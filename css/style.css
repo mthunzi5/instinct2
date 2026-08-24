@@ -14,15 +14,15 @@
   --bg-elevated:   #1c1c1a;
   --text:          #f5f5f0;
   --text-dim:      #b6b3a8;
-  --gold:          #c9a227;
-  --gold-bright:   #e8cf7a;
-  --gold-gradient: linear-gradient(135deg, #f4e5a1 0%, #c9a227 45%, #8a6d1a 100%);
+  --gold:          #6fbf73;
+  --gold-bright:   #a8e6a1;
+  --gold-gradient: linear-gradient(135deg, #d4f4c8 0%, #6fbf73 45%, #3f8f4a 100%);
   --line:          rgba(245,245,240,0.12);
   --line-strong:   rgba(245,245,240,0.28);
   --overlay:       rgba(0,0,0,0.55);
   --font-display:  'Playfair Display', Georgia, serif;
   --font-body:     'Jost', 'Segoe UI', sans-serif;
-  --shadow-gold:   0 0 40px rgba(201,162,39,0.22);
+  --shadow-gold:   0 0 40px rgba(111,191,115,0.22);
   --shadow-soft:   0 20px 50px rgba(0,0,0,0.45);
   --radius:        2px;
   --container:     1280px;
@@ -36,30 +36,30 @@
   --bg-elevated:   #efece2;
   --text:          #101010;
   --text-dim:      #55524a;
-  --gold:          #a3801f;
-  --gold-bright:   #7d611a;
-  --gold-gradient: linear-gradient(135deg, #cba43c 0%, #a3801f 55%, #7d611a 100%);
+  --gold:          #4f9153;
+  --gold-bright:   #3c7a40;
+  --gold-gradient: linear-gradient(135deg, #a8d6a0 0%, #4f9153 55%, #3c7a40 100%);
   --line:          rgba(10,10,10,0.12);
   --line-strong:   rgba(10,10,10,0.28);
   --overlay:       rgba(0,0,0,0.35);
-  --shadow-gold:   0 0 40px rgba(163,128,31,0.18);
+  --shadow-gold:   0 0 40px rgba(79,145,83,0.18);
   --shadow-soft:   0 20px 50px rgba(0,0,0,0.12);
 }
 
 /* Accent colour toggle — independent of the light/dark background toggle.
-   Swaps every --gold token to a light-green palette; background/text are
-   untouched. */
-:root[data-accent="green"]{
-  --gold:          #6fbf73;
-  --gold-bright:   #a8e6a1;
-  --gold-gradient: linear-gradient(135deg, #d4f4c8 0%, #6fbf73 45%, #3f8f4a 100%);
-  --shadow-gold:   0 0 40px rgba(111,191,115,0.22);
+   Default accent is green (above); this switches every --gold token back
+   to the gold palette. Background/text are untouched either way. */
+:root[data-accent="gold"]{
+  --gold:          #c9a227;
+  --gold-bright:   #e8cf7a;
+  --gold-gradient: linear-gradient(135deg, #f4e5a1 0%, #c9a227 45%, #8a6d1a 100%);
+  --shadow-gold:   0 0 40px rgba(201,162,39,0.22);
 }
-:root[data-theme="light"][data-accent="green"]{
-  --gold:          #4f9153;
-  --gold-bright:   #3c7a40;
-  --gold-gradient: linear-gradient(135deg, #a8d6a0 0%, #4f9153 55%, #3c7a40 100%);
-  --shadow-gold:   0 0 40px rgba(79,145,83,0.18);
+:root[data-theme="light"][data-accent="gold"]{
+  --gold:          #a3801f;
+  --gold-bright:   #7d611a;
+  --gold-gradient: linear-gradient(135deg, #cba43c 0%, #a3801f 55%, #7d611a 100%);
+  --shadow-gold:   0 0 40px rgba(163,128,31,0.18);
 }
 
 /* ---------- Reset ---------- */

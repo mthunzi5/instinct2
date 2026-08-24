@@ -97,19 +97,19 @@ function initThemeToggle() {
   });
 }
 
-/* ---------- Accent colour toggle (gold / green) ----------
+/* ---------- Accent colour toggle (green default / gold) ----------
    Independent of the light/dark background toggle above. */
 function initAccentToggle() {
   const root = document.documentElement;
   const btn = document.querySelector(".accent-toggle");
   const saved = localStorage.getItem("instinct2-accent");
-  if (saved) root.setAttribute("data-accent", saved);
+  if (saved === "gold") root.setAttribute("data-accent", "gold");
 
   if (!btn) return;
   btn.addEventListener("click", () => {
-    const current = root.getAttribute("data-accent") === "green" ? "green" : "gold";
-    const next = current === "green" ? "gold" : "green";
-    if (next === "gold") {
+    const current = root.getAttribute("data-accent") === "gold" ? "gold" : "green";
+    const next = current === "gold" ? "green" : "gold";
+    if (next === "green") {
       root.removeAttribute("data-accent");
     } else {
       root.setAttribute("data-accent", next);
