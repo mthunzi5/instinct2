@@ -8,6 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initHeaderScroll();
   initMobileNav();
   initThemeToggle();
+  initAccentToggle();
   initRevealOnScroll();
   initSuitFilters();
   initTestimonialSlider();
@@ -93,6 +94,27 @@ function initThemeToggle() {
     const next = current === "light" ? "dark" : "light";
     root.setAttribute("data-theme", next);
     localStorage.setItem("instinct2-theme", next);
+  });
+}
+
+/* ---------- Accent colour toggle (gold / green) ----------
+   Independent of the light/dark background toggle above. */
+function initAccentToggle() {
+  const root = document.documentElement;
+  const btn = document.querySelector(".accent-toggle");
+  const saved = localStorage.getItem("instinct2-accent");
+  if (saved) root.setAttribute("data-accent", saved);
+
+  if (!btn) return;
+  btn.addEventListener("click", () => {
+    const current = root.getAttribute("data-accent") === "green" ? "green" : "gold";
+    const next = current === "green" ? "gold" : "green";
+    if (next === "gold") {
+      root.removeAttribute("data-accent");
+    } else {
+      root.setAttribute("data-accent", next);
+    }
+    localStorage.setItem("instinct2-accent", next);
   });
 }
 
