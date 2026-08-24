@@ -48,6 +48,10 @@ function applyBookingLinks() {
   document.querySelectorAll("[data-whatsapp-link]").forEach((el) => {
     el.setAttribute("href", SITE_CONFIG.whatsapp);
   });
+  document.querySelectorAll("[data-social]").forEach((el) => {
+    const url = SITE_CONFIG.social && SITE_CONFIG.social[el.dataset.social];
+    if (url) el.setAttribute("href", url);
+  });
 }
 
 /* ---------- Sticky header ---------- */

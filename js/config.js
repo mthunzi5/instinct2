@@ -18,7 +18,7 @@ const SITE_CONFIG = {
   // keep in sync with addressLine1/addressLine2 above.
   mapQuery: "405-407 Dr Pixley Kaseme Street, Durban, South Africa",
   phone: "+27 00 000 0000",       // TODO: replace with real number
-  whatsapp: "https://wa.me/27000000000", // TODO: replace with real WhatsApp link
+  whatsapp: "https://wa.me/27678497629",
   email: "info@instinct2.co.za",  // TODO: replace with real email
 
   hours: [
@@ -30,6 +30,6 @@ const SITE_CONFIG = {
   social: {
     instagram: "#", // TODO
     facebook: "#",  // TODO
-    tiktok: "#"     // TODO
+    tiktok: "https://www.tiktok.com/@siewe.taffou"
   }
 };

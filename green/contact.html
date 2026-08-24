@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &amp; Book a Fitting | Instinct 2 Suits, Durban</title>
+<meta name="description" content="Book a suit fitting at Instinct 2 — West Walk Building, Shop 116, 405–407 Dr Pixley Kaseme Street, Durban. Call, WhatsApp or send an enquiry.">
+<meta property="og:title" content="Contact & Book a Fitting | Instinct 2 Suits, Durban">
+<meta property="og:description" content="Book a suit fitting at Instinct 2 — West Walk Building, Shop 116, Durban.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style-green.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 48 48" fill="none"><path d="M24 39C24 39 8 28.2 8 17.3C8 11.2 12.7 7 18.4 7C21 7 23.2 8.4 24 10.4C24.8 8.4 27 7 29.6 7C35.3 7 40 11.2 40 17.3C40 28.2 24 39 24 39Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><line x1="8" y1="40" x2="40" y2="8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><polyline points="30,8 40,8 40,18" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="brand-word">INSTINCT<sup>2</sup></span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="collection.html">Collection</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="contact.html#enquiry" data-booking-link class="btn btn-green nav-cta">Book a Fitting</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" aria-label="Toggle light / dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <a href="contact.html#enquiry" data-booking-link class="btn btn-green">Book a Fitting</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <p class="eyebrow">Get In Touch</p>
+    <h1>Book A Fitting</h1>
+    <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+  </div>
+</div>
+
+<section id="enquiry">
+  <div class="container">
+    <div class="split reveal" style="align-items:start;">
+
+      <div class="split-body">
+        <p class="eyebrow">Send An Enquiry</p>
+        <h2 class="section-title">Let's Talk Fit</h2>
+        <p style="color:var(--text-dim);margin-bottom:2rem;">Tell us a bit about what you're after and we'll get back to you to schedule a fitting at Shop 116.</p>
+
+        <form id="enquiry-form" class="form-grid">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="field">
+            <label for="interest">What Are You Looking For?</label>
+            <select id="interest" name="interest">
+              <option>Business Suit</option>
+              <option>Wedding Suit</option>
+              <option>Tuxedo</option>
+              <option>Casual Suit / Blazer</option>
+              <option>Alterations</option>
+              <option>Corporate Uniforms</option>
+              <option>Not Sure Yet</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us about the occasion, timing, or anything else we should know."></textarea>
+          </div>
+          <button type="submit" class="btn btn-green" style="align-self:start;">Send Enquiry</button>
+          <p class="form-note">This form is a front-end demo — connect it to email, WhatsApp or a booking system when ready.</p>
+          <div id="enquiry-success" class="form-success">Thank you — your enquiry has been noted. We'll be in touch shortly to confirm your fitting.</div>
+        </form>
+      </div>
+
+      <div class="split-body">
+        <div class="info-card">
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <h4>Visit The Store</h4>
+              <p data-store-address>West Walk Building, Shop 116</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <div>
+              <h4>Call Us</h4>
+              <a href="tel:" data-store-phone>+27 00 000 0000</a>
+            </div>
+          </div>
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <div>
+              <h4>Email Us</h4>
+              <a href="mailto:" data-store-email>info@instinct2.co.za</a>
+            </div>
+          </div>
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <div>
+              <h4>Opening Hours</h4>
+              <p>Mon – Fri: 09:00 – 18:00</p>
+              <p>Saturday: 09:00 – 15:00</p>
+              <p>Sunday: Closed</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-frame" style="margin-top:1.6rem;">
+          <iframe class="js-map" title="Instinct 2 location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+        <p class="form-note">Also accessible from Anton Lembede Street.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="index.html" class="brand">
+          <svg class="brand-mark" viewBox="0 0 48 48" fill="none"><path d="M24 39C24 39 8 28.2 8 17.3C8 11.2 12.7 7 18.4 7C21 7 23.2 8.4 24 10.4C24.8 8.4 27 7 29.6 7C35.3 7 40 11.2 40 17.3C40 28.2 24 39 24 39Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><line x1="8" y1="40" x2="40" y2="8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><polyline points="30,8 40,8 40,18" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="brand-word">INSTINCT<sup>2</sup></span>
+        </a>
+        <p>A made-to-measure suit store on West Walk, Shop 116 — precision tailoring for the moments that matter.</p>
+        <div class="footer-social">
+          <a href="#" data-social="instagram" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a>
+          <a href="#" data-social="facebook" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" data-social="tiktok" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 3v12.5a3.5 3.5 0 1 1-2-3.16"/><path d="M9 3c1 3 3 5 6 5.5"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collection.html">Collection</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><span data-store-address>West Walk Building, Shop 116</span></li>
+          <li><a href="tel:" data-store-phone>+27 00 000 0000</a></li>
+          <li><a href="mailto:" data-store-email>info@instinct2.co.za</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-newsletter">
+        <h4>Stay Sharp</h4>
+        <p style="color:var(--text-dim);font-size:.88rem;">Join our list for new arrivals and styling tips.</p>
+        <form>
+          <input type="email" placeholder="Your email" required>
+          <button type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year></span> Instinct 2. All rights reserved.</span>
+      <span>West Walk Building, Shop 116</span>
+      <a href="../index.html">View Gold Design &rarr;</a>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/27678497629" data-whatsapp-link target="_blank" rel="noopener" class="whatsapp-fab" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16.005 3C9.383 3 4 8.383 4 15.005c0 2.65.874 5.099 2.353 7.077L4.5 28.5l6.59-1.816a11.94 11.94 0 0 0 4.915 1.05h.005c6.622 0 12.005-5.383 12.005-12.005C28.015 8.383 22.632 3 16.005 3zm0 21.86h-.004a9.83 9.83 0 0 1-5.02-1.375l-.36-.214-3.72 1.024 1.007-3.68-.235-.377a9.79 9.79 0 0 1-1.51-5.233c0-5.42 4.412-9.832 9.845-9.832 2.63 0 5.1 1.026 6.96 2.888a9.77 9.77 0 0 1 2.884 6.955c0 5.42-4.412 9.844-9.847 9.844zm5.4-7.38c-.296-.148-1.75-.864-2.022-.963-.272-.099-.47-.148-.668.148-.198.297-.767.963-.94 1.161-.173.198-.347.223-.643.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.018-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.074-.148-.668-1.61-.916-2.205-.242-.58-.487-.502-.668-.512l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.148.198 2.096 3.2 5.077 4.487.71.306 1.263.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.75-.715 1.997-1.406.247-.69.247-1.283.173-1.406-.074-.123-.272-.198-.57-.347z"/></svg>
+</a>
+
+<script src="../js/config.js"></script>
+<script src="../js/script.js"></script>
+</body>
+</html>
